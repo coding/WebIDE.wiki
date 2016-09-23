@@ -28,8 +28,6 @@ Listed below are all docker related command in `ide.sh`
 
 If you encounter any problem using `ide.sh`, try get around it using docker CLI directly.
 
-### Run
-
 If app state persistency is not important to you (that is, app data will be gone when container get deleted), simply run this one-liner:
 ```
 docker run -p 8080:8080 --name webide webide/webide
