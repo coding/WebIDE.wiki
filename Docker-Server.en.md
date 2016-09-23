@@ -1,11 +1,11 @@
-### Run in a docker container
+# Run in a docker container
 
 We've provides a docker image on docker hub: [webide](https://hub.docker.com/r/webide/webide/). Pull it and create a container, then run with command:
 ```
 ./ide.sh docker run
 ```
 
-#### Using `ide.sh`
+## Using `ide.sh`
 
 If you make changes on source code, you can recompile and run with commands:
 ```
@@ -24,11 +24,11 @@ Listed below are all docker related command in `ide.sh`
 ./ide.sh docker remove # remove container
 ```
 
-#### Using `docker` CLI
+## Using `docker` CLI
 
 If you encounter any problem using `ide.sh`, try get around it using docker CLI directly.
 
-##### Run
+### Run
 
 If app state persistency is not important to you (that is, app data will be gone when container get deleted), simply run this one-liner:
 ```
