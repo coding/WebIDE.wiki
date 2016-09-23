@@ -1,6 +1,4 @@
-# Docker 版
-
-## 使用 ide.sh
+# 使用 ide.sh
 
 webide 镜像已上传到 docker hub: [webide](https://hub.docker.com/r/webide/webide/)，可以直接从 docker hub 拉取镜像、创建容器并执行。
 
@@ -25,11 +23,11 @@ webide 镜像已上传到 docker hub: [webide](https://hub.docker.com/r/webide/w
 ./ide.sh docker remove # 删除 container
 ```
 
-## 使用 docker 命令
+# 使用 docker 命令
 
 如果在使用脚本的过程中遇到了困难，可以直接使用 docker 的命令。
 
-### 直接运行
+## 直接运行
 
 如果不想保存应用的状态，即删除 container 后，应用的数据也会消失，可以执行：
 ```
@@ -41,7 +39,7 @@ docker run -p 8080:8080 --name webide webide/webide
 docker create -p 8080:8080 -v $HOME/.coding-ide-home:/home/coding/.coding-ide-home --name webide webide/webide
 ```
 
-### 编译、运行
+## 编译、运行
 ```
 docker build -t webide/webide
 docker run -p 8080:8080 --name webide webide/webide
